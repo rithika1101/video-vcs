@@ -1,0 +1,59 @@
+{
+  "tracks": [
+    {
+      "id": "V1",
+      "clips": [
+        {
+          "id": "intro",
+          "media": "sha256:a1f3",
+          "src_out": 8.0,
+          "start": 0.0,
+          "grade": "warm",
+          "src_in": 0.0
+        },
+        {
+          "id": "interview",
+          "media": "sha256:9c2e",
+          "src_out": 34.0,
+          "start": 8.0,
+          "grade": "neutral",
+          "src_in": 12.0
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "clips": [
+        {
+          "id": "title",
+          "src_out": 4.0,
+          "media": "sha256:1d08",
+          "start": 2.0,
+          "grade": "none",
+          "src_in": 0.0
+        },
+        {
+          "id": "broll",
+          "media": "sha256:77bd",
+          "src_out": 10.0,
+          "start": 32.0,
+          "grade": "neutral",
+          "src_in": 0.0
+        }
+      ]
+    },
+    {
+      "id": "A1",
+      "clips": [
+        {
+          "id": "music",
+          "media": "sha256:e450",
+          "src_out": 42.0,
+          "start": 0.0,
+          "grade": "none",
+          "src_in": 0.0
+        }
+      ]
+    }
+  ]
+}

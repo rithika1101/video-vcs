@@ -1,0 +1,50 @@
+{
+  "tracks": [
+    {
+      "id": "V1",
+      "clips": [
+        {
+          "id": "intro",
+          "media": "sha256:a1f3",
+          "start": 0.0,
+          "src_in": 0.0,
+          "src_out": 8.0,
+          "grade": "warm"
+        },
+        {
+          "id": "interview",
+          "media": "sha256:9c2e",
+          "start": 8.0,
+          "src_in": 12.0,
+          "src_out": 34.0,
+          "grade": "neutral"
+        },
+        {
+          "id": "broll",
+          "media": "sha256:77bd",
+          "start": 32.0,
+          "src_in": 0.0,
+          "src_out": 10.0,
+          "grade": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "clips": []
+    },
+    {
+      "id": "A1",
+      "clips": [
+        {
+          "id": "music",
+          "media": "sha256:e450",
+          "start": 0.0,
+          "src_in": 0.0,
+          "src_out": 42.0,
+          "grade": "none"
+        }
+      ]
+    }
+  ]
+}
